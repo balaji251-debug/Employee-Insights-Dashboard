@@ -5,7 +5,7 @@ Employee data analysis and Power BI dashboard using Excel, MySQL, and Power BI.
 
 ## Project Overview
 
-Employee Insights Dashboard is a Data Analytics project created to analyze employee data and generate useful insights about employee distribution, salary, departments, cities, and gender.
+Employee Insights Dashboard is a Data Analytics project created to analyze employee data and generate useful insights about employee distribution, salary, departments, cities, and gender
 
 ## Objective
 
