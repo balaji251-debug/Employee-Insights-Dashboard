@@ -13,7 +13,7 @@ The objective of this project is to clean, analyze, and visualize employee data 
 
 ## Dataset
 
-The dataset contains 500 employee records with the following columns:
+The dataset contains 6000 employee records with the following columns:
 
 - Employee_ID
 - Name
